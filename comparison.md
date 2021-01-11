@@ -1,3 +1,4 @@
+**Connect components:**
 |graph     |java | python |Network x|
 |:-------------|:---------|:-----------|:------------|
 |G_10_80_1| 0| 0| 0
