@@ -13,10 +13,14 @@ Connect component:finds the Strongly Connected Component(SCC) that node id1 is a
 
 
 **computer Details:**
-Model:
-Ram Memory:
-Operation system:
-Processor:
+
+**Model:**
+
+**Ram Memory:**
+
+**Operation system:**
+
+**Processor:**
 
 **Shorted path:**
 |graph     |java | python |Network x|
