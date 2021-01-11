@@ -3,9 +3,11 @@
 
 ## **3 methods:**
 
-shorted path: check the shortest path from node id1 to node id2. return the distance of the path, a list of the nodes ids that the path goes through.
-Connect components: finds all the Strongly Connected Component(SCC) in the graph.
-Connect component:finds the Strongly Connected Component(SCC) that node id1 is a part of.
+**shorted path:** check the shortest path from node id1 to node id2. return the distance of the path, a list of the nodes ids that the path goes through.
+
+**Connect components:** finds all the Strongly Connected Component(SCC) in the graph.
+
+**Connect component:** finds the Strongly Connected Component(SCC) that node id1 is a part of.
 
 ## **6 graphs:**
 
