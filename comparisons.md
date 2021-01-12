@@ -16,11 +16,11 @@ G_10_80_1 , G_100_800_1 , G_1000_8000_1, G_10000_80000_1, G_20000_160000_1, G_30
 
 ## **computer Details:**
 
-**Model:**
+**Model:** DELL p93G
+  
+**Reg Tipe No:** P93G001
 
 **Ram Memory:** 16 GB
-
-**Operation system:**
 
 **Processor:** Intel(R) Core(TM) i7-8565U CPU @ 1.80GHz 1.99 GHz
 
