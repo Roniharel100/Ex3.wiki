@@ -18,11 +18,11 @@ G_10_80_1 , G_100_800_1 , G_1000_8000_1, G_10000_80000_1, G_20000_160000_1, G_30
 
 **Model:**
 
-**Ram Memory:**
+**Ram Memory:** 16 GB
 
 **Operation system:**
 
-**Processor:**
+**Processor:** Intel(R) Core(TM) i7-8565U CPU @ 1.80GHz 1.99 GHz
 
 ## **Shorted path:**
 |graph     |java | python |Network x|
